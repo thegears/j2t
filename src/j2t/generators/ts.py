@@ -1,6 +1,6 @@
 from j2t.models import Array, Object, Type
 
-ts = {
+TS_MAP = {
     "string": "string",
     "integer": "number",
     "float": "number",
@@ -27,5 +27,5 @@ def convert(types: Type):
             return ts[types]
 
 
-def generate(types:Type):
+def generate(types: Type):
     return f"export interface Root {convert(types)}\n"

@@ -1,2 +1,5 @@
+from j2t.cli import app
+
+
 def main() -> None:
-    print("Hello from j2t!")
+    app()

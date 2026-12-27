@@ -24,7 +24,7 @@ def convert(types: Type):
         case Array(items):
             return f"{convert(items)}[]"
         case str():
-            return ts[types]
+            return TS_MAP[types]
 
 
 def generate(types: Type):

@@ -20,5 +20,9 @@ def main(
 
     types = infer_type(data)
 
+    generated: str
+
     if lang == Lang.TS:
-        print(generate(types))
+        generated = generate(types)
+
+    file.with_suffix(".ts").write_text(generated, encoding="utf-8")

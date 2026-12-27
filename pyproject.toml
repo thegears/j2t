@@ -7,7 +7,9 @@ authors = [
     { name = "thegears", email = "semh.1362@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "typer>=0.30.1",
+]
 
 [project.scripts]
 j2t = "j2t:main"

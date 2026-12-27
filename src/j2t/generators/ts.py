@@ -10,18 +10,22 @@ ts = {
 }
 
 
-def generate(types: Type):
+def convert(types: Type):
 
     match types:
         case Object(properties):
             object_types = {}
 
             for k, v in properties.items():
-                object_types[k] = generate(v)
+                object_types[k] = convert(v)
 
             return object_types
 
         case Array(items):
-            return f"{generate(items)}[]"
+            return f"{convert(items)}[]"
         case str():
             return ts[types]
+
+
+def generate(types:Type):
+    return f"export interface Root {convert(types)}\n"

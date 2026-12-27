@@ -24,5 +24,4 @@ def main(
 
     if lang == Lang.TS:
         generated = generate(types)
-
-    file.with_suffix(".ts").write_text(generated, encoding="utf-8")
+        file.with_suffix(".ts").write_text(generated, encoding="utf-8")

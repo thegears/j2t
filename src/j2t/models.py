@@ -6,6 +6,7 @@ class Lang(str, Enum):
     TS = "ts"
     PYDANTIC = "pydantic"
     RUST = "rust"
+    GO = "go"
 
 
 @dataclass

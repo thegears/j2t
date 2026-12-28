@@ -24,6 +24,7 @@ def convert(types: Type, class_name: str = "Root"):
                     lines.append(f"    {k}: {resolve(v, k)}")
 
                 classes.append("\n".join(lines))
+                return class_name
             case Array(items):
                 return f"list[{resolve(items, field_name)}]"
 

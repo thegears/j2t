@@ -38,7 +38,7 @@ j2t -f <path> -l <ts|pydantic|rust|go>
 
 ```json
 {
-  "name": "tgs1",
+  "name": "Semih",
   "age": 21,
   "skills": ["py", "rs"],
   "detail": {

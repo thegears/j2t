@@ -30,6 +30,10 @@ def convert(types: Type, class_name: str = "Root"):
             case str():
                 return PY_MAP.get(node, "Any")
 
+    resolve(types, class_name)
+
+    return classes
+
 
 def generate(types: Type):
     header = "from typing import Any\nfrom pydantic import BaseModel\n\n"

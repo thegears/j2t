@@ -21,7 +21,7 @@ def convert(types: Type, class_name: str = "Root"):
                 lines = [f"class {class_name}(BaseModel):"]
 
                 for k, v in properties.items():
-                    lines.append(f"\n    {k}: {resolve(v, k)}")
+                    lines.append(f"    {k}: {resolve(v, k)}")
 
                 classes.append("\n".join(lines))
             case Array(items):
